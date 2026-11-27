@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FridayFinds — Real Black Friday Deals, Checked by Hand</title>
+<meta name="description" content="A hand-checked list of real Black Friday deals: sale price, usual price, discount, store, check date and source for every deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="kicker">Black Friday 2026</p>
+    <h1>FridayFinds</h1>
+    <p class="tagline">Real Black Friday deals, checked by hand.</p>
+    <p class="honest">Every price below was read at the named store or deals source on the date shown. No invented deals.</p>
+    <div class="stats" id="stats" aria-label="Deal summary"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Find a deal">
+    <label class="field field-search">
+      <span>Search</span>
+      <input id="q" type="search" placeholder="Try headphones, LEGO, vacuum…" autocomplete="off">
+    </label>
+    <label class="field">
+      <span>Category</span>
+      <select id="cat"></select>
+    </label>
+    <label class="field">
+      <span>Store</span>
+      <select id="store"></select>
+    </label>
+    <label class="field">
+      <span>Minimum discount</span>
+      <select id="min">
+        <option value="0">Any discount</option>
+        <option value="20">20% or more</option>
+        <option value="30">30% or more</option>
+        <option value="40">40% or more</option>
+        <option value="50">50% or more</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Sort by</span>
+      <select id="sort">
+        <option value="discount">Biggest discount</option>
+        <option value="saving">Biggest saving ($)</option>
+        <option value="price">Lowest price</option>
+        <option value="name">Name (A–Z)</option>
+      </select>
+    </label>
+  </section>
+
+  <p class="count" id="count" role="status"></p>
+  <section class="grid" id="grid" aria-label="Deals"></section>
+  <p class="empty" id="empty" hidden>No deals match — try clearing a filter.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <h2>How to read the verdicts</h2>
+    <ul class="legend">
+      <li><span class="badge badge-real">REAL DEAL</span> The price was checked against history or a stable usual price, and the saving holds up.</li>
+      <li><span class="badge badge-solid">SOLID PRICE</span> A genuine, worthwhile saving on the usual price, with nothing suspicious found.</li>
+      <li><span class="badge badge-check">CHECK FIRST</span> Something needs a second look — a small saving, a disputed usual price, or a list price that may have been raised before the sale.</li>
+    </ul>
+    <p>Prices were checked on the dates shown and can change or sell out at any time. The “View at” links open a search for that exact product at the named store, so you always land on the store itself and can confirm the live price before you buy.</p>
+    <p class="small">FridayFinds is a hand-made deal list for Black Friday 2026. Store names belong to their owners.</p>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
